@@ -1,19 +1,13 @@
-// ⚔️ Kinora Website
+// ⚔️ KINORA
 
-console.log("⚔️ Kinora - Guardian of the Golden Dawn");
+document.addEventListener("DOMContentLoaded", () => {
 
-document.addEventListener("DOMContentLoaded", function () {
-    console.log("Kinora website loaded successfully.");
+    document.body.style.opacity = "0";
 
-    const buttons = document.querySelectorAll(".btn");
+    setTimeout(() => {
+        document.body.style.transition = "1.5s";
+        document.body.style.opacity = "1";
+    }, 100);
 
-    buttons.forEach(button => {
-        button.addEventListener("mouseenter", () => {
-            button.style.transform = "translateY(-3px)";
-        });
-
-        button.addEventListener("mouseleave", () => {
-            button.style.transform = "translateY(0)";
-        });
-    });
+    console.log("⚔️ Kinora - Guardian of the Golden Dawn");
 });
