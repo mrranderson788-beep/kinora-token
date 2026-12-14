@@ -1,83 +1,98 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KINORA | Guardian of the Golden Dawn</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-<nav>
-    <h1>⚔️ KINORA</h1>
-</nav>
+body {
+    background: #080808;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
 
-<section class="hero">
-    <div class="hero-text">
-        <h2>Guardian of the Golden Dawn</h2>
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
 
-        <p>
-            In a market consumed by darkness, a guardian emerged.
-            Armed with the Blade of Light, Kinora leads believers
-            through chaos and into the next great cycle.
-        </p>
+.hero-image {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #28ff7a;
+}
 
-        <div class="buttons">
-            <a href="#" class="btn">🚀 Buy Kinora</a>
+h1 {
+    font-size: 4rem;
+    color: #ffd700;
+    margin-top: 20px;
+}
 
-            <a href="https://t.me/kinora1122"
-               target="_blank"
-               class="btn">
-               📢 Telegram
-            </a>
+h2 {
+    color: #28ff7a;
+    margin-bottom: 20px;
+}
 
-            <a href="https://x.com/Kinora1122"
-               target="_blank"
-               class="btn">
-               🐦 X
-            </a>
-        </div>
-    </div>
+.section {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #111;
+    border: 1px solid #28ff7a;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(40,255,122,0.3);
+}
 
-    <div class="hero-image">
-        <img src="3.jpg" alt="Kinora Guardian">
-    </div>
-</section>
+.section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
 
-<section class="section">
-    <h2>The Legend</h2>
+.section p {
+    margin-bottom: 15px;
+}
 
-    <p>
-        Long before the meme wars, a guardian stood watch over the realm.
-        When fear spread and conviction faded, Kinora raised the Blade of
-        Light and united believers under a single banner.
-    </p>
-</section>
+.buttons {
+    margin-top: 25px;
+}
 
-<section class="section">
-    <h2>Why Kinora?</h2>
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #28ff7a;
+    color: #000;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
 
-    <div class="card">⚔️ Community Driven</div>
-    <div class="card">☀️ Powered By The Golden Dawn</div>
-    <div class="card">🔥 Meme Fueled Growth</div>
-    <div class="card">🚀 Built For The Next Bull Cycle</div>
-</section>
+.btn:hover {
+    background: #ffd700;
+    transform: scale(1.05);
+}
 
-<section class="section">
-    <h2>The Prophecy</h2>
+footer {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #28ff7a;
+    margin-top: 50px;
+}
 
-    <div class="card">⚔️ Phase I - The Awakening</div>
-    <div class="card">🔥 Phase II - The Gathering</div>
-    <div class="card">🚀 Phase III - The Ascension</div>
-    <div class="card">👑 Phase IV - The Golden Age</div>
-</section>
+footer h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
 
-<footer>
-    <h3>KINORA</h3>
-    <p>Community Driven • Meme Powered • Built For Legends</p>
-</footer>
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
 
-<script src="script.js"></script>
+    .section {
+        margin: 25px 15px;
+    }
+}
 
-</body>
-</html>
