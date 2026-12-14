@@ -1,140 +1,83 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINORA | Guardian of the Golden Dawn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-body{
-    background:#050505;
-    color:white;
-    font-family:Arial, sans-serif;
-}
+<nav>
+    <h1>⚔️ KINORA</h1>
+</nav>
 
-.hero{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    padding:50px 10%;
-    background:linear-gradient(to bottom,#050505,#111111);
-}
+<section class="hero">
+    <div class="hero-text">
+        <h2>Guardian of the Golden Dawn</h2>
 
-.content{
-    max-width:600px;
-}
+        <p>
+            In a market consumed by darkness, a guardian emerged.
+            Armed with the Blade of Light, Kinora leads believers
+            through chaos and into the next great cycle.
+        </p>
 
-.content h1{
-    font-size:6rem;
-    color:#FFD700;
-    text-shadow:0 0 25px #FFD700;
-    margin-bottom:15px;
-}
+        <div class="buttons">
+            <a href="#" class="btn">🚀 Buy Kinora</a>
 
-.content h2{
-    color:#D4AF37;
-    margin-bottom:20px;
-}
+            <a href="https://t.me/kinora1122"
+               target="_blank"
+               class="btn">
+               📢 Telegram
+            </a>
 
-.content p{
-    font-size:1.2rem;
-    line-height:1.8;
-    margin-bottom:30px;
-}
+            <a href="https://x.com/Kinora1122"
+               target="_blank"
+               class="btn">
+               🐦 X
+            </a>
+        </div>
+    </div>
 
-.buttons{
-    display:flex;
-    flex-wrap:wrap;
-    gap:15px;
-}
+    <div class="hero-image">
+        <img src="3.jpg" alt="Kinora Guardian">
+    </div>
+</section>
 
-.btn{
-    background:#FFD700;
-    color:black;
-    text-decoration:none;
-    padding:15px 30px;
-    border-radius:10px;
-    font-weight:bold;
-    transition:.3s;
-}
+<section class="section">
+    <h2>The Legend</h2>
 
-.btn:hover{
-    box-shadow:0 0 25px #FFD700;
-    transform:translateY(-3px);
-}
+    <p>
+        Long before the meme wars, a guardian stood watch over the realm.
+        When fear spread and conviction faded, Kinora raised the Blade of
+        Light and united believers under a single banner.
+    </p>
+</section>
 
-.image img{
-    width:550px;
-    max-width:100%;
-    filter:drop-shadow(0 0 40px rgba(255,215,0,.6));
-    animation:float 4s ease-in-out infinite;
-}
+<section class="section">
+    <h2>Why Kinora?</h2>
 
-@keyframes float{
-    0%{transform:translateY(0);}
-    50%{transform:translateY(-15px);}
-    100%{transform:translateY(0);}
-}
+    <div class="card">⚔️ Community Driven</div>
+    <div class="card">☀️ Powered By The Golden Dawn</div>
+    <div class="card">🔥 Meme Fueled Growth</div>
+    <div class="card">🚀 Built For The Next Bull Cycle</div>
+</section>
 
-.story,
-.features,
-.roadmap{
-    padding:80px 10%;
-    text-align:center;
-}
+<section class="section">
+    <h2>The Prophecy</h2>
 
-.story h2,
-.features h2,
-.roadmap h2{
-    color:#FFD700;
-    font-size:2.5rem;
-    margin-bottom:30px;
-}
+    <div class="card">⚔️ Phase I - The Awakening</div>
+    <div class="card">🔥 Phase II - The Gathering</div>
+    <div class="card">🚀 Phase III - The Ascension</div>
+    <div class="card">👑 Phase IV - The Golden Age</div>
+</section>
 
-.story p{
-    max-width:800px;
-    margin:15px auto;
-    line-height:1.8;
-}
+<footer>
+    <h3>KINORA</h3>
+    <p>Community Driven • Meme Powered • Built For Legends</p>
+</footer>
 
-.feature-box{
-    background:#111;
-    border:1px solid #FFD700;
-    border-radius:15px;
-    padding:20px;
-    margin:15px auto;
-    max-width:500px;
-}
+<script src="script.js"></script>
 
-.roadmap p{
-    margin:15px 0;
-    font-size:1.2rem;
-}
-
-footer{
-    text-align:center;
-    padding:50px;
-    background:#000;
-    border-top:1px solid #FFD700;
-}
-
-footer h3{
-    color:#FFD700;
-    margin-bottom:10px;
-}
-
-@media(max-width:900px){
-
-    .hero{
-        flex-direction:column;
-        text-align:center;
-        padding-top:100px;
-    }
-
-    .content h1{
-        font-size:4rem;
-    }
-
-    .buttons{
-        justify-content:center;
-    }
-}
+</body>
+</html>
