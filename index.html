@@ -225,3 +225,919 @@ nav {
     background: linear-gradient(
         135deg,
         #ff3048,
+        #a50018
+    );
+
+    color: white;
+    border: 1px solid var(--red);
+
+    font: bold 12px Arial, sans-serif;
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px #e5092488;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--brightred);
+}
+
+/* GENERAL */
+
+section {
+    padding: 100px 24px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.title {
+    text-align: center;
+    font-size: clamp(33px, 5vw, 58px);
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 0 0 20px #a5001844;
+}
+
+.subtitle {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+    font-size: 17px;
+    line-height: 2;
+    color: var(--gray);
+}
+
+.red-line {
+    width: 110px;
+    height: 3px;
+    background: var(--red);
+    margin: 25px auto;
+    box-shadow: 0 0 20px var(--red);
+}
+
+.red-text {
+    color: var(--brightred);
+    font-weight: bold;
+}
+
+/* THE LEGEND */
+
+.legend {
+    background:
+        radial-gradient(
+            circle at center,
+            #4a000f44,
+            transparent 70%
+        ),
+        #101010;
+}
+
+.legend-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 60px;
+
+    background: #191919;
+
+    border: 1px solid #8b0018;
+
+    box-shadow:
+        0 0 50px #a5001820;
+}
+
+.legend-box p {
+    font-size: 19px;
+    line-height: 2.1;
+    margin-bottom: 25px;
+    color: #dddddd;
+}
+
+/* STORY PHASES */
+
+.phases {
+    background: #0b0b0b;
+}
+
+.phase-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+
+.phase {
+    background:
+        linear-gradient(
+            145deg,
+            #1e1e1e,
+            #111111
+        );
+
+    padding: 40px;
+    border: 1px solid #57000f;
+
+    transition: 0.3s;
+}
+
+.phase:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+}
+
+.phase.active {
+    border: 2px solid var(--red);
+
+    box-shadow:
+        0 0 35px #e5092433;
+
+    background:
+        linear-gradient(
+            145deg,
+            #34000b,
+            #131313
+        );
+}
+
+.phase-number {
+    font-size: 50px;
+    color: var(--red);
+}
+
+.phase h3 {
+    font-size: 29px;
+    margin: 20px 0;
+    color: white;
+}
+
+.phase p {
+    font: 16px/1.9 Arial, sans-serif;
+    color: #c7c7c7;
+}
+
+.status {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-top: 25px;
+
+    border: 1px solid var(--red);
+
+    color: var(--brightred);
+
+    font: bold 11px Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+.active .status {
+    background: var(--red);
+    color: white;
+}
+
+/* CURRENT CHAPTER */
+
+.story {
+    background:
+        radial-gradient(
+            circle at top,
+            #76001555,
+            transparent 65%
+        ),
+        #090909;
+}
+
+.story-book {
+    max-width: 850px;
+    margin: auto;
+    padding: 65px;
+
+    background: #171717;
+
+    border: 1px solid var(--red);
+
+    box-shadow:
+        0 0 65px #a5001825;
+
+    text-align: center;
+}
+
+.story-symbol {
+    font-size: 70px;
+    color: var(--red);
+    margin-bottom: 25px;
+    text-shadow: 0 0 30px var(--red);
+}
+
+.story-book h3 {
+    font-size: clamp(27px, 4vw, 43px);
+    color: white;
+    margin-bottom: 30px;
+}
+
+.story-book p {
+    font-size: 19px;
+    line-height: 2.2;
+    color: #dedede;
+    margin-bottom: 27px;
+}
+
+.story-book .highlight {
+    color: var(--brightred);
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* GUARDIAN VALUES */
+
+.values {
+    background: #140509;
+}
+
+.value-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.value {
+    background: #1b1b1b;
+    text-align: center;
+    padding: 45px 30px;
+    border-top: 3px solid var(--red);
+}
+
+.value-icon {
+    font-size: 45px;
+    color: var(--red);
+    margin-bottom: 20px;
+}
+
+.value h3 {
+    font-size: 27px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.value p {
+    font: 15px/1.9 Arial, sans-serif;
+    color: #bcbcbc;
+}
+
+/* COMMUNITY */
+
+.community {
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #9a001b55,
+            transparent 65%
+        ),
+        #090909;
+}
+
+.community p {
+    max-width: 650px;
+    margin: 25px auto;
+
+    font-size: 19px;
+    line-height: 2;
+    color: #dddddd;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    border-top: 1px solid #760015;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer strong {
+    font-size: 30px;
+    color: white;
+    letter-spacing: 5px;
+}
+
+footer p {
+    font: 13px/2 Arial, sans-serif;
+    color: #999999;
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        font-size: 11px;
+    }
+
+    .phase-grid,
+    .value-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 65px 18px;
+    }
+
+    .hero-content {
+        padding: 210px 20px 95px;
+    }
+
+    .hero h1 {
+        font-size: clamp(50px,13vw,85px);
+        letter-spacing: 2px;
+    }
+
+    .red-moon {
+        width: 220px;
+        height: 220px;
+    }
+
+    .red-moon::after {
+        font-size: 80px;
+    }
+
+    .legend-box,
+    .story-book {
+        padding: 35px 23px;
+    }
+
+    .legend-box p,
+    .story-book p {
+        font-size: 17px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .red-moon {
+        animation: none;
+    }
+
+    .btn,
+    .phase {
+        transition: none;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+
+<nav>
+
+<a href="#home" class="logo">
+KIN<span>O</span>RA
+</a>
+
+<div class="nav-links">
+
+<a href="#legend">THE LEGEND</a>
+
+<a href="#phases">THE JOURNEY</a>
+
+<a href="#story">THE GATHERING</a>
+
+<a href="#community">COMMUNITY</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+
+<div class="red-moon"></div>
+
+<div class="hero-content">
+
+<div class="hero-label">
+THE LEGEND OF THE CRIMSON GUARDIAN
+</div>
+
+<h1>KINORA</h1>
+
+<h2>THE WARRIOR WHO NEVER ABANDONS HER OWN</h2>
+
+<p>
+She was never born to rule.
+
+She was born to protect.
+
+Through darkness, through storms,
+and beneath the crimson sky,
+Kinora stands beside her Guardians.
+
+Her courage is her strength.
+
+Her loyalty is her legacy.
+</p>
+
+<a href="#legend" class="btn">
+ENTER THE LEGEND
+</a>
+
+<a href="#story" class="btn btn-outline">
+FOLLOW HER JOURNEY
+</a>
+
+</div>
+
+</div>
+
+<!-- THE LEGEND -->
+
+<section class="legend" id="legend">
+
+<div class="container">
+
+<h2 class="title">
+THE LEGEND OF KINORA
+</h2>
+
+<div class="red-line"></div>
+
+<p class="subtitle">
+Long before the Guardians gathered,
+a warrior walked alone beneath the stars.
+</p>
+
+<div class="legend-box">
+
+<p>
+In a realm where darkness covered
+the forgotten lands,
+a lone woman warrior
+stood against the unknown.
+</p>
+
+<p class="red-text">
+HER NAME WAS KINORA.
+</p>
+
+<p>
+She sought no crown.
+
+She demanded no throne.
+
+Her strength came from courage,
+her purpose from loyalty,
+and her spirit from an unbreakable
+promise to protect others.
+</p>
+
+<p>
+Across distant mountains,
+through silent forests,
+and beneath storm-covered skies,
+Kinora followed a mysterious
+golden light.
+</p>
+
+<p>
+She did not know exactly where
+the light would lead her.
+</p>
+
+<p>
+But she understood one truth.
+</p>
+
+<p class="red-text">
+NO GUARDIAN SHOULD STAND ALONE.
+</p>
+
+<p>
+And so her journey began.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOUR PHASES -->
+
+<section class="phases" id="phases">
+
+<div class="container">
+
+<h2 class="title">
+THE FOUR PHASES
+</h2>
+
+<div class="red-line"></div>
+
+<p class="subtitle">
+Four chapters.
+One legendary woman warrior.
+A journey built on courage, loyalty, and unity.
+</p>
+
+<div class="phase-grid">
+
+<div class="phase">
+
+<div class="phase-number">I</div>
+
+<h3>THE AWAKENING</h3>
+
+<p>
+The first golden light
+breaks through the darkness.
+
+Kinora awakens to her purpose.
+
+A lone warrior begins a journey
+that will change the realm forever.
+</p>
+
+<span class="status">COMPLETED</span>
+
+</div>
+
+<div class="phase active">
+
+<div class="phase-number">II</div>
+
+<h3>THE GATHERING</h3>
+
+<p>
+The golden symbol shines
+above the mountains.
+
+Guardians from distant lands
+begin to answer the call.
+
+Kinora travels beneath
+the night sky,
+watching over those
+who stand beside her.
+
+The Gathering has begun.
+</p>
+
+<span class="status">CURRENT CHAPTER</span>
+
+</div>
+
+<div class="phase">
+
+<div class="phase-number">III</div>
+
+<h3>THE ASCENSION</h3>
+
+<p>
+Beyond the horizon,
+a new chapter awaits.
+
+The Guardians will discover
+what their unity can become.
+
+But the next part of
+the legend remains unwritten.
+</p>
+
+<span class="status">COMING SOON</span>
+
+</div>
+
+<div class="phase">
+
+<div class="phase-number">IV</div>
+
+<h3>THE GOLDEN AGE</h3>
+
+<p>
+Beyond the storms lies
+the promise of a brighter future.
+
+The final chapter of Kinora's
+legend has yet to unfold.
+</p>
+
+<span class="status">COMING SOON</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CURRENT CHAPTER -->
+
+<section class="story" id="story">
+
+<div class="container">
+
+<h2 class="title">
+THE GATHERING
+</h2>
+
+<div class="red-line"></div>
+
+<p class="subtitle">
+PHASE II: THE CALL BENEATH THE GOLDEN SKY
+</p>
+
+<div class="story-book">
+
+<div class="story-symbol">⚔</div>
+
+<h3>
+WHEN THE GUARDIANS ANSWERED
+</h3>
+
+<p>
+Night had fallen across the realm.
+</p>
+
+<p>
+High above the mountains,
+a golden symbol appeared
+among the clouds.
+</p>
+
+<p>
+Its brilliant light stretched
+across forests, valleys,
+and forgotten lands.
+</p>
+
+<p>
+Beneath the stars,
+Kinora traveled through
+the darkness.
+</p>
+
+<p>
+Her armor reflected
+the golden light.
+
+Her blade rested at her side.
+</p>
+
+<p>
+She was not searching
+for a throne.
+</p>
+
+<p class="highlight">
+SHE WAS WATCHING OVER HER PEOPLE.
+</p>
+
+<p>
+Far beyond the mountains,
+the first Guardians saw the light.
+</p>
+
+<p>
+One by one,
+they answered.
+</p>
+
+<p>
+Warriors emerged from
+forgotten lands.
+
+Protectors stepped forward
+from distant valleys.
+</p>
+
+<p>
+They followed the golden symbol
+until their paths crossed
+beneath the night sky.
+</p>
+
+<p>
+Kinora stood among them.
+</p>
+
+<p>
+Not above them.
+
+Not as a ruler.
+</p>
+
+<p class="highlight">
+AS ONE OF THEM.
+</p>
+
+<p>
+The Guardians looked toward
+the distant horizon.
+</p>
+
+<p>
+The darkness had not disappeared.
+
+The storms had not ended.
+</p>
+
+<p>
+But something had changed.
+</p>
+
+<p>
+They were no longer alone.
+</p>
+
+<p>
+Beneath the golden light,
+their loyalty became their strength.
+
+Their unity became their promise.
+</p>
+
+<p class="highlight">
+THE GATHERING CONTINUES.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GUARDIAN VALUES -->
+
+<section class="values">
+
+<div class="container">
+
+<h2 class="title">
+THE GUARDIAN CODE
+</h2>
+
+<div class="red-line"></div>
+
+<p class="subtitle">
+The values that guide Kinora
+and every Guardian who answers the call.
+</p>
+
+<div class="value-grid">
+
+<div class="value">
+
+<div class="value-icon">⚔</div>
+
+<h3>COURAGE</h3>
+
+<p>
+Face the unknown.
+
+Walk through the storm.
+
+Never surrender your purpose.
+</p>
+
+</div>
+
+<div class="value">
+
+<div class="value-icon">◆</div>
+
+<h3>LOYALTY</h3>
+
+<p>
+Protect those beside you.
+
+Honor the bond.
+
+Never abandon your own.
+</p>
+
+</div>
+
+<div class="value">
+
+<div class="value-icon">✦</div>
+
+<h3>UNITY</h3>
+
+<p>
+No Guardian stands alone.
+
+Together, the community
+becomes stronger.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="community" id="community">
+
+<div class="container">
+
+<h2 class="title">
+JOIN THE GUARDIANS
+</h2>
+
+<div class="red-line"></div>
+
+<p>
+The golden symbol is shining.
+
+The Guardians are gathering.
+
+Kinora's journey continues.
+</p>
+
+<p>
+Join the community,
+follow her legend,
+and become part of
+the Guardian's Legacy.
+</p>
+
+<a href="https://t.me/kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+class="btn">
+JOIN TELEGRAM
+</a>
+
+<a href="https://x.com/Kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+class="btn btn-outline">
+FOLLOW ON X
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+<strong>KINORA</strong>
+
+<p>THE CRIMSON GUARDIAN</p>
+
+<p>
+NOT A QUEEN. NOT A RULER.
+
+A WARRIOR. A PROTECTOR.
+</p>
+
+<p>
+© <span id="year"></span> KINORA.
+ALL RIGHTS RESERVED.
+</p>
+
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
+
+</body>
+</html>
