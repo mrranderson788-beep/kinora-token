@@ -1,809 +1,929 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#08090e">
-<meta name="description" content="Kinora: The Guardian's Legacy. A warrior's journey through awakening, gathering, ascension, and the golden age.">
+
 <title>KINORA | The Guardian's Legacy</title>
 
+<meta name="description" content="Kinora: The Guardian's Legacy. A warrior's journey through darkness, loyalty, and unity.">
+
 <style>
+
 :root {
-  --gold: #e8b957;
-  --bright: #ffe4a0;
-  --dark: #08090e;
-  --panel: #13151d;
-  --text: #e8e6df;
-  --muted: #a6a5ab;
+--gold: #e9bd62;
+--bright: #ffe4a4;
+--dark: #08090d;
+--panel: #15161c;
+--text: #e8e3d7;
 }
 
 * {
-  box-sizing: border-box;
+box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  background: var(--dark);
-  color: var(--text);
-  font-family: Georgia, serif;
-  overflow-x: hidden;
+margin: 0;
+background: var(--dark);
+color: var(--text);
+font-family: Georgia, serif;
+overflow-x: hidden;
 }
 
 a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button {
-  font: inherit;
+text-decoration: none;
+color: inherit;
 }
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(8,9,14,.94);
-  backdrop-filter: blur(16px);
-  border-bottom: 1px solid #493b22;
+background: rgba(5,6,10,0.96);
+border-bottom: 1px solid #6b4a20;
+position: sticky;
+top: 0;
+z-index: 100;
 }
 
 nav {
-  max-width: 1200px;
-  margin: auto;
-  padding: 19px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
+max-width: 1200px;
+margin: auto;
+padding: 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
 }
 
 .logo {
-  color: var(--gold);
-  font-size: 25px;
-  font-weight: bold;
-  letter-spacing: 4px;
-  text-shadow: 0 0 22px #b78b39;
+font-size: 26px;
+font-weight: bold;
+letter-spacing: 4px;
+color: var(--gold);
+text-shadow: 0 0 20px #dca747;
 }
 
-.navlinks {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  font: 13px Arial, sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 2px;
+.nav-links {
+display: flex;
+gap: 20px;
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 1px;
 }
 
-.navlinks a:hover {
-  color: var(--gold);
+.nav-links a:hover {
+color: var(--gold);
 }
+
+/* HERO SECTION */
 
 .hero {
-  min-height: 92vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  position: relative;
-  padding: 90px 20px;
-  background:
-    radial-gradient(ellipse at 50% 25%, #79602b44, transparent 42%),
-    radial-gradient(ellipse at 50% 95%, #a1752330, transparent 55%),
-    linear-gradient(#08090e, #12141d 65%, #08090e);
+min-height: 90vh;
+display: grid;
+grid-template-columns: 1fr 1fr;
+align-items: center;
+background:
+radial-gradient(circle at 35% 45%, #8b651b28, transparent 55%),
+linear-gradient(120deg,#08090d,#17130d);
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  width: 290px;
-  height: 290px;
-  border: 2px solid #cda34764;
-  border-radius: 50%;
-  top: 15%;
-  left: 50%;
-  transform: translateX(-50%);
-  box-shadow:
-    0 0 90px #e6ae3e30,
-    inset 0 0 70px #e6ae3e17;
-  pointer-events: none;
+.hero-text {
+padding: 60px 8%;
 }
 
-.hero-content {
-  position: relative;
-  z-index: 2;
-}
-
-.eyebrow {
-  color: var(--gold);
-  font: 12px Arial, sans-serif;
-  letter-spacing: 5px;
-  text-transform: uppercase;
+.hero-label {
+color: var(--gold);
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 4px;
 }
 
 .hero h1 {
-  font-size: clamp(65px, 13vw, 145px);
-  margin: 20px 0 5px;
-  color: var(--bright);
-  letter-spacing: 8px;
-  text-shadow:
-    0 0 35px #e4ab4866,
-    0 8px 15px #000;
+font-size: clamp(60px,9vw,125px);
+color: var(--bright);
+letter-spacing: 5px;
+margin: 20px 0;
+line-height: 1;
+text-shadow: 0 0 35px #dba84955;
 }
 
 .hero h2 {
-  color: var(--gold);
-  font-size: clamp(19px, 4vw, 35px);
-  letter-spacing: 4px;
-  margin: 5px 0 28px;
+font-size: clamp(23px,3vw,38px);
+color: var(--gold);
+margin-bottom: 25px;
 }
 
 .hero p {
-  max-width: 620px;
-  margin: 0 auto 35px;
-  font-size: 19px;
-  line-height: 1.9;
-  color: #d4c9ae;
+font-size: 18px;
+line-height: 1.9;
+color: #d3cabb;
+max-width: 520px;
 }
 
-.btn {
-  display: inline-block;
-  padding: 15px 28px;
-  margin: 7px;
-  border: 1px solid var(--gold);
-  background: linear-gradient(130deg,#e9bd69,#98702f);
-  color: #111;
-  font: bold 12px Arial, sans-serif;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  transition: .25s;
+.hero-image {
+height: 90vh;
+min-height: 600px;
+position: relative;
+overflow: hidden;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 25px #d9ab4970;
+.hero-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center;
+display: block;
 }
 
-.btn.secondary {
-  background: transparent;
-  color: var(--gold);
+.hero-image::after {
+content: "";
+position: absolute;
+inset: 0;
+background:
+linear-gradient(to right,#08090d 0%,transparent 22%),
+linear-gradient(to top,#08090d 0%,transparent 24%);
+pointer-events: none;
 }
+
+.button {
+display: inline-block;
+padding: 15px 27px;
+margin: 10px 8px 10px 0;
+background: linear-gradient(135deg,#f6d083,#a77931);
+color: #090909;
+font-family: Arial, sans-serif;
+font-size: 12px;
+font-weight: bold;
+letter-spacing: 2px;
+border: 1px solid var(--gold);
+transition: 0.3s;
+}
+
+.button:hover {
+transform: translateY(-4px);
+box-shadow: 0 0 25px #e6b95577;
+}
+
+.button-outline {
+background: transparent;
+color: var(--gold);
+}
+
+/* GENERAL */
 
 section {
-  padding: 100px 22px;
+padding: 95px 20px;
 }
 
 .container {
-  max-width: 1100px;
-  margin: auto;
+max-width: 1150px;
+margin: auto;
 }
 
-.section-title {
-  text-align: center;
-  font-size: clamp(32px, 6vw, 55px);
-  color: var(--gold);
-  margin: 0 0 15px;
+.title {
+text-align: center;
+font-size: clamp(35px,5vw,55px);
+color: var(--gold);
+margin: 0 0 20px;
+text-shadow: 0 0 25px #a77b3250;
 }
 
-.section-subtitle {
-  text-align: center;
-  color: var(--muted);
-  font: 15px Arial, sans-serif;
-  line-height: 1.8;
-  max-width: 650px;
-  margin: 0 auto 65px;
+.subtitle {
+max-width: 700px;
+margin: 0 auto 55px;
+text-align: center;
+font: 16px/1.9 Arial, sans-serif;
+color: #aaa39a;
 }
 
-.divider {
-  width: 110px;
-  height: 1px;
-  background: var(--gold);
-  margin: 25px auto;
-  box-shadow: 0 0 15px var(--gold);
+.gold-line {
+width: 110px;
+height: 2px;
+background: var(--gold);
+margin: 25px auto;
+box-shadow: 0 0 20px var(--gold);
 }
+
+/* THE LEGEND */
 
 .legend {
-  background: linear-gradient(180deg,#10121a,#08090e);
+background: #101117;
 }
 
-.legend-box {
-  max-width: 800px;
-  margin: auto;
-  border-left: 2px solid var(--gold);
-  padding: 25px 35px;
-  background: #ffffff06;
+.legend-content {
+max-width: 850px;
+margin: auto;
+padding: 45px;
+border: 1px solid #765625;
+background: linear-gradient(135deg,#19191f,#0c0d12);
+box-shadow: 0 0 45px #a4762019;
 }
 
-.legend-box p {
-  font-size: 19px;
-  line-height: 2;
-  color: #d2cfc7;
+.legend-content p {
+font-size: 19px;
+line-height: 2;
+color: #d4d0c8;
 }
 
-.highlight {
-  color: var(--gold);
+.gold {
+color: var(--gold);
 }
+
+/* PHASES */
 
 .phases {
-  background:
-    radial-gradient(circle at 50% 40%,#9d75131a,transparent 60%),
-    #090a10;
+background:
+radial-gradient(circle at center,#87601b20,transparent 60%),
+#090a0e;
 }
 
 .phase-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 25px;
+display: grid;
+grid-template-columns: repeat(2,1fr);
+gap: 25px;
 }
 
-.phase-card {
-  background: linear-gradient(145deg,#1c1d26,#101117);
-  border: 1px solid #514226;
-  padding: 35px;
-  position: relative;
-  transition: .3s;
+.phase {
+background: linear-gradient(145deg,#1a1b22,#101116);
+padding: 35px;
+border: 1px solid #514126;
+transition: 0.3s;
 }
 
-.phase-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--gold);
-  box-shadow: 0 12px 35px #0009;
+.phase:hover {
+transform: translateY(-6px);
+border-color: var(--gold);
 }
 
-.phase-card.current {
-  border-color: var(--gold);
-  box-shadow: 0 0 28px #c48c2a28;
+.phase.active {
+border: 1px solid var(--gold);
+box-shadow: 0 0 30px #b4883130;
 }
 
 .phase-number {
-  font: 12px Arial, sans-serif;
-  color: var(--gold);
-  letter-spacing: 4px;
+font-family: Arial, sans-serif;
+font-size: 12px;
+letter-spacing: 3px;
+color: var(--gold);
 }
 
-.phase-card h3 {
-  color: var(--bright);
-  font-size: 28px;
-  margin: 18px 0;
+.phase h3 {
+font-size: 29px;
+color: var(--bright);
 }
 
-.phase-card p {
-  color: #bdbbc0;
-  font: 15px/1.9 Arial, sans-serif;
+.phase p {
+font: 15px/1.9 Arial, sans-serif;
+color: #bbb8b0;
 }
 
 .status {
-  display: inline-block;
-  color: var(--gold);
-  border: 1px solid #735b32;
-  padding: 8px 12px;
-  margin-top: 18px;
-  font: bold 10px Arial, sans-serif;
-  letter-spacing: 2px;
+display: inline-block;
+margin-top: 18px;
+padding: 9px 13px;
+border: 1px solid #84632f;
+color: var(--gold);
+font: bold 11px Arial, sans-serif;
+letter-spacing: 2px;
 }
 
-.current .status {
-  background: var(--gold);
-  color: #08090e;
+.active .status {
+background: var(--gold);
+color: black;
 }
+
+/* CURRENT CHAPTER */
 
 .story {
-  background: linear-gradient(180deg,#0b0d13,#191710,#08090e);
+background:
+linear-gradient(180deg,#090a0e,#17140d,#090a0e);
 }
 
-.story-panel {
-  max-width: 820px;
-  margin: auto;
-  padding: 55px;
-  border: 1px solid #5b4729;
-  background: #08090eaa;
-  box-shadow: 0 0 60px #b1822520;
-  text-align: center;
+.story-box {
+max-width: 850px;
+margin: auto;
+text-align: center;
+padding: 55px;
+border: 1px solid #795826;
+background: #08090edc;
+box-shadow: 0 0 60px #b4872824;
 }
 
-.story-panel h3 {
-  color: var(--bright);
-  font-size: 35px;
+.story-symbol {
+font-size: 65px;
+color: var(--gold);
+text-shadow: 0 0 30px #e2ad4d;
 }
 
-.story-panel p {
-  font-size: 18px;
-  line-height: 2;
-  color: #d6d0bd;
+.story-box h3 {
+font-size: 35px;
+color: var(--bright);
 }
 
-.emblem {
-  font-size: 65px;
-  color: var(--gold);
-  text-shadow: 0 0 30px #b98b35;
+.story-box p {
+font-size: 18px;
+line-height: 2;
+color: #d4ccbb;
 }
 
 .quote {
-  font-size: 27px;
-  color: var(--gold);
-  font-style: italic;
-  text-align: center;
-  max-width: 800px;
-  margin: 50px auto 0;
-  line-height: 1.7;
+text-align: center;
+font-size: 26px;
+font-style: italic;
+color: var(--gold);
+margin-top: 55px;
+line-height: 1.7;
 }
 
+/* GUARDIAN CODE */
+
 .values {
-  background: #090b11;
+background: #0b0c12;
 }
 
 .value-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 25px;
+display: grid;
+grid-template-columns: repeat(3,1fr);
+gap: 25px;
 }
 
-.value-card {
-  text-align: center;
-  padding: 40px 25px;
-  background: #141620;
-  border-top: 2px solid var(--gold);
+.value {
+padding: 38px;
+text-align: center;
+background: #161820;
+border-top: 2px solid var(--gold);
 }
 
-.value-card .icon {
-  color: var(--gold);
-  font-size: 40px;
+.value-icon {
+font-size: 45px;
+color: var(--gold);
 }
 
-.value-card h3 {
-  color: var(--bright);
-  font-size: 25px;
+.value h3 {
+color: var(--bright);
+font-size: 26px;
 }
 
-.value-card p {
-  color: #bab8b1;
-  font: 15px/1.8 Arial, sans-serif;
+.value p {
+color: #bcb8ae;
+font: 15px/1.8 Arial, sans-serif;
 }
+
+/* COMMUNITY */
 
 .community {
-  text-align: center;
-  background:
-    radial-gradient(circle at center,#87601b32,transparent 65%),
-    #08090e;
+text-align: center;
+background:
+radial-gradient(circle,#79571b30,transparent 65%),
+#08090d;
 }
 
 .community p {
-  max-width: 640px;
-  margin: 20px auto 35px;
-  line-height: 1.9;
-  color: #c7bfae;
-  font-size: 18px;
+max-width: 650px;
+margin: 25px auto;
+font-size: 19px;
+line-height: 1.9;
 }
 
 footer {
-  text-align: center;
-  padding: 35px 20px;
-  border-top: 1px solid #42351d;
-  color: #a9a49a;
-  background: #07080c;
-  font: 12px Arial, sans-serif;
-  line-height: 2;
+padding: 40px 20px;
+text-align: center;
+background: #06070a;
+border-top: 1px solid #5a421f;
+font: 12px/2 Arial, sans-serif;
+color: #aaa397;
 }
 
 footer strong {
-  color: var(--gold);
-  letter-spacing: 3px;
+color: var(--gold);
+font-size: 21px;
+letter-spacing: 4px;
 }
 
-@media(max-width:750px) {
-  nav {
-    flex-direction: column;
-  }
+/* MOBILE */
 
-  .navlinks {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 14px;
-    font-size: 11px;
-  }
+@media(max-width:800px){
 
-  .phase-grid,
-  .value-grid {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 65px 18px;
-  }
-
-  .story-panel {
-    padding: 30px 22px;
-  }
-
-  .hero::before {
-    width: 210px;
-    height: 210px;
-  }
-
-  .hero h1 {
-    letter-spacing: 2px;
-  }
+nav {
+flex-direction: column;
 }
 
-@media(prefers-reduced-motion:reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  .btn,
-  .phase-card {
-    transition: none;
-  }
+.nav-links {
+flex-wrap: wrap;
+justify-content: center;
+gap: 13px;
 }
+
+.hero {
+grid-template-columns: 1fr;
+}
+
+.hero-image {
+grid-row: 1;
+height: 520px;
+min-height: 0;
+}
+
+.hero-image::after {
+background: linear-gradient(to top,#08090d,transparent 45%);
+}
+
+.hero-text {
+text-align: center;
+padding: 35px 20px 65px;
+}
+
+.hero h1 {
+font-size: clamp(50px,13vw,85px);
+}
+
+.hero p {
+margin-left: auto;
+margin-right: auto;
+}
+
+.phase-grid,
+.value-grid {
+grid-template-columns: 1fr;
+}
+
+section {
+padding: 65px 18px;
+}
+
+.legend-content,
+.story-box {
+padding: 28px 22px;
+}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+html {
+scroll-behavior: auto;
+}
+.button,.phase {
+transition: none;
+}
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <nav>
-    <a class="logo" href="#home">KINORA</a>
+<nav>
 
-    <div class="navlinks">
-      <a href="#legend">The Legend</a>
-      <a href="#phases">The Journey</a>
-      <a href="#story">Current Chapter</a>
-      <a href="#community">Community</a>
-    </div>
-  </nav>
+<a href="#home" class="logo">KINORA</a>
+
+<div class="nav-links">
+<a href="#legend">LEGEND</a>
+<a href="#phases">THE JOURNEY</a>
+<a href="#story">CURRENT CHAPTER</a>
+<a href="#community">COMMUNITY</a>
+</div>
+
+</nav>
 </header>
 
 <main>
 
-<section class="hero" id="home">
-  <div class="hero-content">
+<!-- HERO -->
 
-    <div class="eyebrow">
-      A LEGEND FORGED THROUGH LOYALTY
-    </div>
+<div class="hero" id="home">
 
-    <h1>KINORA</h1>
+<div class="hero-text">
 
-    <h2>THE GUARDIAN'S LEGACY</h2>
+<span class="hero-label">
+THE LEGEND LIVES ON
+</span>
 
-    <div class="divider"></div>
+<h1>KINORA</h1>
 
-    <p>
-      Not a king. Not a ruler.
-      A warrior born to protect.
-      Through darkness, through storms,
-      through the unknown, the Guardian
-      never abandons his own.
-    </p>
+<h2>THE GUARDIAN'S LEGACY</h2>
 
-    <a href="#story" class="btn">
-      Enter the Story
-    </a>
+<div class="gold-line"></div>
 
-    <a href="https://t.me/kinora1122"
-       class="btn secondary"
-       target="_blank"
-       rel="noopener noreferrer">
-      Join the Guardians
-    </a>
+<p>
+Not a king. Not a ruler.
 
-  </div>
-</section>
+A warrior forged through darkness.
+
+A protector guided by loyalty.
+
+Through every storm, Kinora stands beside his people.
+</p>
+
+<a href="#story" class="button">
+ENTER THE STORY
+</a>
+
+<a href="https://t.me/kinora1122"
+class="button button-outline"
+target="_blank"
+rel="noopener noreferrer">
+JOIN THE GUARDIANS
+</a>
+
+</div>
+
+<div class="hero-image">
+<img src="warlord.jpg"
+alt="Kinora, the golden-armored warrior, standing with the Guardians beneath a glowing celestial symbol.">
+</div>
+
+</div>
+
+<!-- LEGEND -->
 
 <section class="legend" id="legend">
-  <div class="container">
 
-    <h2 class="section-title">THE LEGEND</h2>
+<div class="container">
 
-    <p class="section-subtitle">
-      Every legend begins with a purpose.
-      Kinora's purpose has always been protection.
-    </p>
+<h2 class="title">THE LEGEND OF KINORA</h2>
 
-    <div class="legend-box">
+<p class="subtitle">
+Every legend begins with a purpose.
+Kinora's purpose has always been protection.
+</p>
 
-      <p>
-        Before the Guardians gathered,
-        before the golden symbol appeared
-        across the heavens,
-        a lone warrior stood against the darkness.
-      </p>
+<div class="legend-content">
 
-      <p>
-        His name was
-        <span class="highlight">KINORA.</span>
-      </p>
+<p>
+Before the Guardians gathered, before the golden
+symbol appeared above the realm, a lone warrior
+stood against the darkness.
+</p>
 
-      <p>
-        He sought no throne.
-        He demanded no crown.
-        His strength came not from power,
-        but from loyalty to those beside him.
-      </p>
+<p class="gold">
+His name was KINORA.
+</p>
 
-      <p>
-        A golden light became his guide.
-        Through silence and storms,
-        he moved forward, knowing that
-        no Guardian should stand alone.
-      </p>
+<p>
+He sought no throne and demanded no crown.
+His strength came not from ruling others,
+but from protecting those beside him.
+</p>
 
-      <p>
-        Now the call travels across the realm.
-        The Guardians are answering.
-        And the legend continues.
-      </p>
+<p>
+Across forgotten lands and beneath uncertain skies,
+Kinora followed a mysterious golden light.
+</p>
 
-    </div>
+<p>
+Through storms, silence, and danger,
+the warrior continued forward.
+</p>
 
-  </div>
+<p>
+He knew that courage alone could not shape
+the future of the realm.
+</p>
+
+<p>
+Something greater was needed.
+</p>
+
+<p class="gold">
+The Guardians needed to unite.
+</p>
+
+<p>
+And so the call began.
+</p>
+
+</div>
+</div>
 </section>
+
+<!-- PHASES -->
 
 <section class="phases" id="phases">
-  <div class="container">
 
-    <h2 class="section-title">THE FOUR PHASES</h2>
+<div class="container">
 
-    <p class="section-subtitle">
-      Four chapters. One Guardian.
-      A journey shaped by courage,
-      loyalty, and unity.
-    </p>
+<h2 class="title">THE FOUR PHASES</h2>
 
-    <div class="phase-grid">
+<p class="subtitle">
+Four chapters. One warrior.
+A legendary journey toward unity.
+</p>
 
-      <article class="phase-card">
-        <span class="phase-number">CHAPTER 01</span>
+<div class="phase-grid">
 
-        <h3>THE AWAKENING</h3>
+<div class="phase">
 
-        <p>
-          The first light breaks through the darkness.
-          A warrior awakens to his purpose.
-          The path ahead is uncertain,
-          but Kinora knows what he must protect.
-        </p>
+<span class="phase-number">PHASE 01</span>
 
-        <span class="status">COMPLETED</span>
-      </article>
+<h3>THE AWAKENING</h3>
 
-      <article class="phase-card current">
-        <span class="phase-number">CHAPTER 02</span>
+<p>
+The first golden light cuts through the darkness.
 
-        <h3>THE GATHERING</h3>
+Kinora awakens to his purpose.
 
-        <p>
-          Beneath a golden symbol in the sky,
-          Guardians begin to gather.
-          Kinora travels through the night,
-          watching over those who answer the call.
-          The bond grows stronger.
-        </p>
+A lone warrior begins a journey
+that will change the realm forever.
+</p>
 
-        <span class="status">CURRENT CHAPTER</span>
-      </article>
+<span class="status">COMPLETED</span>
 
-      <article class="phase-card">
-        <span class="phase-number">CHAPTER 03</span>
+</div>
 
-        <h3>THE ASCENSION</h3>
+<div class="phase active">
 
-        <p>
-          A chapter still waiting to unfold.
-          The Guardians will discover
-          what their unity can become
-          when the next challenge arrives.
-        </p>
+<span class="phase-number">PHASE 02</span>
 
-        <span class="status">COMING SOON</span>
-      </article>
+<h3>THE GATHERING</h3>
 
-      <article class="phase-card">
-        <span class="phase-number">CHAPTER 04</span>
+<p>
+The golden symbol shines across the night sky.
 
-        <h3>THE GOLDEN AGE</h3>
+Guardians from distant lands answer its call.
 
-        <p>
-          The final chapter remains unwritten.
-          Beyond the storms,
-          the promise of a golden age
-          shines on the horizon.
-        </p>
+Kinora walks beneath the stars,
+watching over those who stand beside him.
 
-        <span class="status">COMING SOON</span>
-      </article>
+The Gathering has begun.
+</p>
 
-    </div>
-  </div>
+<span class="status">CURRENT PHASE</span>
+
+</div>
+
+<div class="phase">
+
+<span class="phase-number">PHASE 03</span>
+
+<h3>THE ASCENSION</h3>
+
+<p>
+A new chapter awaits.
+
+The Guardians will discover the true
+strength of their unity.
+
+The next part of the legend
+remains unwritten.
+</p>
+
+<span class="status">COMING SOON</span>
+
+</div>
+
+<div class="phase">
+
+<span class="phase-number">PHASE 04</span>
+
+<h3>THE GOLDEN AGE</h3>
+
+<p>
+Beyond the storms lies the promise
+of a brighter future.
+
+The final chapter of Kinora's
+legend has yet to unfold.
+</p>
+
+<span class="status">COMING SOON</span>
+
+</div>
+
+</div>
+</div>
 </section>
+
+<!-- STORY -->
 
 <section class="story" id="story">
-  <div class="container">
 
-    <h2 class="section-title">THE STORY CONTINUES</h2>
+<div class="container">
 
-    <p class="section-subtitle">
-      PHASE II: THE GATHERING
-    </p>
+<h2 class="title">THE STORY CONTINUES</h2>
 
-    <div class="story-panel">
+<p class="subtitle">
+PHASE II: THE GATHERING
+</p>
 
-      <div class="emblem">⚔</div>
+<div class="story-box">
 
-      <h3>THE CALL BENEATH THE GOLDEN SKY</h3>
+<div class="story-symbol">⚔</div>
 
-      <p>
-        Night had fallen across the realm.
-      </p>
+<h3>THE CALL OF THE GUARDIANS</h3>
 
-      <p>
-        High above the mountains,
-        the golden symbol illuminated the clouds.
-        Its light reached across distant lands,
-        calling to those who had not yet found their way.
-      </p>
+<p>
+Night had fallen across the realm.
+</p>
 
-      <p>
-        Kinora walked beneath the stars.
-      </p>
+<p>
+Above the distant mountains,
+a golden symbol appeared among the clouds.
+</p>
 
-      <p>
-        His armor caught the faint glow
-        of the moon.
-        His blade rested at his side.
-        He was not searching for a throne.
-      </p>
+<p>
+Its brilliant light stretched across the darkness,
+reaching lands that had long remained silent.
+</p>
 
-      <p>
-        He was watching over his people.
-      </p>
+<p>
+Beneath the stars, Kinora walked alone.
+</p>
 
-      <p>
-        One by one, the Guardians answered
-        the call.
-        Some came from distant valleys.
-        Others emerged from the darkness
-        they had faced alone.
-      </p>
+<p>
+His golden armor reflected the moonlight.
 
-      <p>
-        And as they gathered beneath
-        the golden light,
-        one truth became clear.
-      </p>
+His sword remained at his side.
 
-      <p class="highlight">
-        Their greatest strength
-        was not found in one warrior.
-        It was found in standing together.
-      </p>
+He moved through the night,
+watching over the realm.
+</p>
 
-      <p>
-        Kinora looked toward the horizon.
-        The night was far from over.
-      </p>
+<p>
+Then he saw them.
+</p>
 
-      <p>
-        And his journey continued.
-      </p>
+<p>
+One by one, the Guardians emerged
+from the shadows.
+</p>
 
-    </div>
+<p>
+Warriors from distant valleys.
 
-    <div class="quote">
-      "A Guardian does not stand above his people.
-      He stands beside them."
-    </div>
+Protectors from forgotten lands.
 
-  </div>
+Those who had heard the golden call.
+</p>
+
+<p>
+Kinora stood before them,
+not as their king,
+but as their brother in battle.
+</p>
+
+<p class="gold">
+A Guardian does not stand above his people.
+
+He stands beside them.
+</p>
+
+<p>
+As the golden symbol burned brighter,
+the Guardians raised their swords.
+</p>
+
+<p>
+No longer scattered.
+
+No longer alone.
+</p>
+
+<p>
+Together, they would face whatever
+waited beyond the darkness.
+</p>
+
+<p class="gold">
+THE GATHERING CONTINUES.
+</p>
+
+</div>
+
+<div class="quote">
+"Through every storm, through every darkness,
+Kinora never abandons his own."
+</div>
+
+</div>
 </section>
+
+<!-- GUARDIAN CODE -->
 
 <section class="values">
-  <div class="container">
 
-    <h2 class="section-title">THE GUARDIAN CODE</h2>
+<div class="container">
 
-    <p class="section-subtitle">
-      The principles that guide Kinora
-      and the community standing beside him.
-    </p>
+<h2 class="title">THE GUARDIAN CODE</h2>
 
-    <div class="value-grid">
+<p class="subtitle">
+The values that guide Kinora and the Guardians.
+</p>
 
-      <div class="value-card">
-        <div class="icon">⚔</div>
-        <h3>COURAGE</h3>
-        <p>
-          Face the unknown.
-          Stand firm when the path becomes difficult.
-        </p>
-      </div>
+<div class="value-grid">
 
-      <div class="value-card">
-        <div class="icon">◆</div>
-        <h3>LOYALTY</h3>
-        <p>
-          Honor the bond.
-          Never forget those who stand beside you.
-        </p>
-      </div>
+<div class="value">
 
-      <div class="value-card">
-        <div class="icon">✦</div>
-        <h3>UNITY</h3>
-        <p>
-          No Guardian stands alone.
-          Together, the community writes its story.
-        </p>
-      </div>
+<div class="value-icon">⚔</div>
 
-    </div>
-  </div>
+<h3>COURAGE</h3>
+
+<p>
+Stand strong through every storm.
+
+Face the unknown without surrendering hope.
+</p>
+
+</div>
+
+<div class="value">
+
+<div class="value-icon">◆</div>
+
+<h3>LOYALTY</h3>
+
+<p>
+Protect those who stand beside you.
+
+Never abandon your own.
+</p>
+
+</div>
+
+<div class="value">
+
+<div class="value-icon">✦</div>
+
+<h3>UNITY</h3>
+
+<p>
+No Guardian stands alone.
+
+Together, the community becomes stronger.
+</p>
+
+</div>
+
+</div>
+</div>
 </section>
+
+<!-- COMMUNITY -->
 
 <section class="community" id="community">
 
-  <div class="container">
+<div class="container">
 
-    <div class="emblem">✦</div>
+<h2 class="title">ANSWER THE CALL</h2>
 
-    <h2 class="section-title">
-      JOIN THE GUARDIANS
-    </h2>
+<div class="gold-line"></div>
 
-    <p>
-      The golden symbol is shining.
-      The call has been sent.
-      The Gathering is underway.
-    </p>
+<p>
+The golden symbol shines.
 
-    <p>
-      Follow Kinora's journey,
-      meet the community,
-      and become part of the story.
-    </p>
+The Guardians are gathering.
 
-    <a class="btn"
-       href="https://t.me/kinora1122"
-       target="_blank"
-       rel="noopener noreferrer">
-      JOIN TELEGRAM
-    </a>
+Kinora's journey continues.
+</p>
 
-    <a class="btn secondary"
-       href="https://x.com/Kinora1122"
-       target="_blank"
-       rel="noopener noreferrer">
-      FOLLOW ON X
-    </a>
+<p>
+Join the community and become
+part of the Guardian's Legacy.
+</p>
 
-  </div>
+<a href="https://t.me/kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+class="button">
+JOIN TELEGRAM
+</a>
+
+<a href="https://x.com/Kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+class="button button-outline">
+FOLLOW ON X
+</a>
+
+</div>
 
 </section>
 
 </main>
 
 <footer>
-  <strong>KINORA</strong>
 
-  <p>THE GUARDIAN'S LEGACY</p>
+<strong>KINORA</strong>
 
-  <p>
-    Not a king. A protector.
-    Not alone. A Guardian.
-  </p>
+<p>THE GUARDIAN'S LEGACY</p>
 
-  <p>
-    &copy; <span id="year">2026</span> Kinora.
-    All rights reserved.
-  </p>
+<p>
+NOT A KING. A PROTECTOR.
+</p>
+
+<p>
+© <span id="year">2026</span> KINORA.
+ALL RIGHTS RESERVED.
+</p>
+
 </footer>
 
 <script>
 document.getElementById("year").textContent =
-  new Date().getFullYear();
+new Date().getFullYear();
 </script>
 
 </body>
