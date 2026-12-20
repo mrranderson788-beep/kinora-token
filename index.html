@@ -4,9 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>KINORA | Phase III: The Ascension</title>
+<title>KINORA | PHASE III: THE ASCENSION</title>
+
+<meta name="description" content="Enter the world of Kinora. Discover the five warriors, the Ascension prophecy, and play Kinora: Fiveworld Quest.">
 
 <style>
+
+:root {
+  --black: #070609;
+  --red: #e52b49;
+  --darkred: #370d1b;
+  --gold: #f5cb76;
+  --white: #fff7ef;
+  --gray: #c7b9c0;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -17,172 +29,1292 @@ html {
 
 body {
   margin: 0;
-  background: #080808;
-  color: white;
-  font-family: Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  font-family: Georgia, serif;
 }
 
+section {
+  padding: 85px 20px;
+}
+
+p {
+  line-height: 1.9;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.center {
+  text-align: center;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.section-title {
+  font-size: clamp(35px, 5vw, 60px);
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--gray);
+  max-width: 800px;
+  margin: 0 auto 45px;
+  font-size: 19px;
+}
+
+.button {
+  display: inline-block;
+  background: linear-gradient(135deg, #a31938, #f04460);
+  padding: 16px 28px;
+  margin: 10px 5px;
+  color: white;
+  border: 1px solid #ff768b;
+  border-radius: 6px;
+  font: bold 13px Arial, sans-serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 28px #c42850;
+}
+
+.button.gold-button {
+  background: linear-gradient(135deg, #c79539, #ffe5a0);
+  border-color: #ffe5a0;
+  color: #1b0d09;
+}
+
+.button.outline {
+  background: #170e16;
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+/* NAVIGATION */
+
 header {
-  background: rgba(0,0,0,0.95);
-  border-bottom: 2px solid #a80000;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #09070bec;
+  border-bottom: 1px solid #793247;
   padding: 18px;
   text-align: center;
 }
 
 .logo {
-  color: #ff3030;
-  font-size: 38px;
-  font-weight: 900;
+  color: var(--gold);
+  font-size: 29px;
+  font-weight: bold;
   letter-spacing: 6px;
-  text-shadow: 0 0 25px #8b0000;
 }
 
 nav {
-  margin-top: 18px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 16px;
+  margin-top: 15px;
 }
 
 nav a {
+  font: bold 12px Arial, sans-serif;
   color: white;
-  text-decoration: none;
-  font-weight: bold;
+  margin: 9px;
+  display: inline-block;
 }
 
 nav a:hover {
-  color: #ff3333;
+  color: var(--gold);
 }
 
-.hero {
-  min-height: 650px;
-  background:
-    linear-gradient(to bottom,
-      rgba(0,0,0,0.15),
-      rgba(0,0,0,0.7),
-      #080808),
-    url("warlord.jpg") center/cover no-repeat;
+/* HERO SECTION */
 
+.hero {
+  min-height: 730px;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
+  overflow: hidden;
   text-align: center;
-  padding: 30px;
+  padding: 90px 20px;
+
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      #78213f 0%,
+      #270d19 40%,
+      #080609 80%
+    );
+}
+
+.hero::before {
+  content: "⚔";
+  position: absolute;
+  color: #ffc875;
+  opacity: 0.07;
+  font-size: 350px;
 }
 
 .hero-content {
+  position: relative;
   max-width: 900px;
 }
 
 .hero h1 {
-  font-size: clamp(45px, 9vw, 90px);
-  color: white;
-  text-shadow: 0 0 30px #d00000;
-  margin-bottom: 10px;
+  font-size: clamp(60px, 12vw, 135px);
+  letter-spacing: 8px;
+  margin: 15px 0;
+  color: var(--gold);
+  text-shadow: 0 0 40px #d42a51;
 }
 
 .hero h2 {
-  color: #ff3434;
-  font-size: clamp(24px, 5vw, 42px);
+  font-size: clamp(30px, 5vw, 55px);
+  margin: 10px 0 25px;
 }
 
 .hero p {
   font-size: 21px;
-  line-height: 1.7;
+  color: #f3dce1;
+  max-width: 730px;
+  margin: 25px auto;
 }
 
-.btn {
+.phase-label {
   display: inline-block;
-  background: linear-gradient(135deg,#900000,#ff3030);
-  color: white;
-  text-decoration: none;
-  padding: 15px 28px;
-  margin: 10px;
-  border-radius: 6px;
-  font-weight: bold;
-  box-shadow: 0 0 18px #660000;
-  transition: 0.3s;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 12px 25px;
+  font: bold 13px Arial, sans-serif;
+  letter-spacing: 3px;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-  background: #ff4040;
-}
+/* STORY */
 
-section {
-  padding: 75px 20px;
-  text-align: center;
-}
-
-section h2 {
-  font-size: clamp(30px, 6vw, 47px);
-  color: #ff3535;
-  margin-bottom: 30px;
+.story-section {
+  background: linear-gradient(#0e090e, #240e19, #080609);
 }
 
 .story {
-  background: linear-gradient(#080808,#190000,#080808);
+  max-width: 850px;
+  margin: auto;
+}
+
+.story h3 {
+  color: var(--gold);
+  font-size: 29px;
+  margin-top: 50px;
 }
 
 .story p {
-  max-width: 850px;
-  margin: 20px auto;
   font-size: 19px;
-  line-height: 1.9;
-  color: #ddd;
+  color: #e1d5d7;
+}
+
+.story-quote {
+  color: var(--gold);
+  border-left: 4px solid var(--gold);
+  padding: 25px;
+  margin: 40px 0;
+  font-size: 25px;
+  font-style: italic;
+  background: #210f19;
+}
+
+/* LEGACY */
+
+.legacy {
+  background: #080609;
+}
+
+.legacy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.legacy-card {
+  background: #1c1119;
+  padding: 35px;
+  border: 1px solid #673341;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.legacy-card h3 {
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.legacy-card p {
+  color: var(--gray);
+}
+
+/* WARRIORS */
+
+.warriors {
+  background:
+    radial-gradient(
+      ellipse at top,
+      #491427,
+      #09070b 70%
+    );
+}
+
+.warrior-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.warrior {
+  background: #170e16;
+  border: 1px solid #693448;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.warrior:hover {
+  transform: translateY(-7px);
+  border-color: var(--gold);
+  box-shadow: 0 0 30px #b5254533;
+}
+
+.warrior img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: contain;
+  background: black;
+}
+
+.warrior-info {
+  padding: 25px;
+}
+
+.warrior-number {
+  color: #ff7790;
+  font: bold 12px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+.warrior h3 {
+  color: var(--gold);
+  font-size: 24px;
+}
+
+.warrior-role {
+  color: #ffa9b6;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.warrior p {
+  color: #d4c6cb;
+  font-size: 16px;
+}
+
+.power {
+  border-top: 1px solid #58313c;
+  color: var(--gold);
+  padding-top: 15px;
+  font: bold 13px Arial, sans-serif;
+}
+
+/* GAME */
+
+.game-section {
+  background:
+    radial-gradient(
+      ellipse at center,
+      #52172c,
+      #160b13 65%,
+      #080609
+    );
+}
+
+.game-portal {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 65px 25px;
+  background: linear-gradient(130deg, #290f1c, #08070a);
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 50px #bd315033;
+}
+
+.game-portal h3 {
+  font-size: clamp(29px, 5vw, 48px);
+  color: var(--gold);
+}
+
+.game-portal p {
+  color: #ead8dd;
+  font-size: 20px;
+}
+
+.game-symbol {
+  font-size: 65px;
+}
+
+/* PROPHECY */
+
+.prophecy {
+  background: #09070b;
 }
 
 .phase-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 22px;
-  max-width: 1200px;
-  margin: auto;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
 
 .phase {
-  background: #141414;
-  border: 1px solid #650000;
-  border-radius: 12px;
+  background: #1c1119;
   padding: 30px 20px;
-}
-
-.phase.active {
-  background: linear-gradient(145deg,#360000,#101010);
-  border: 2px solid #ff3030;
-  box-shadow: 0 0 25px #650000;
+  border: 1px solid #663847;
+  border-radius: 10px;
 }
 
 .phase h3 {
-  color: #ff4545;
+  color: var(--gold);
+  font-size: 23px;
 }
 
 .phase p {
-  color: #ccc;
-  line-height: 1.7;
+  color: var(--gray);
 }
 
-.warriors {
-  background: #0d0d0d;
+.phase.active {
+  border: 2px solid var(--gold);
+  background: #411426;
+  box-shadow: 0 0 30px #a8214133;
 }
 
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-  gap: 25px;
-  max-width: 1250px;
-  margin: 40px auto;
+.phase-status {
+  color: #ff8099;
+  font: bold 12px Arial, sans-serif;
 }
 
-.warrior-card {
-  background: #171717;
-  border: 1px solid #780000;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 0 20px #240000;
-  transition: 0.3s;
+/* OATH */
+
+.oath {
+  text-align: center;
+  background: linear-gradient(#260f1b, #080609);
 }
 
-.warrior-card:hover {
-  
+.oath-box {
+  max-width: 750px;
+  margin: auto;
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  padding: 35px;
+}
+
+.oath-box p {
+  font-size: 23px;
+  line-height: 2;
+}
+
+/* COMMUNITY */
+
+.community {
+  background: #140b12;
+  text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 45px 20px;
+  background: #040304;
+  border-top: 1px solid #733347;
+  color: var(--gray);
+}
+
+footer h2 {
+  letter-spacing: 5px;
+  color: var(--gold);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+
+  .warrior-grid,
+  .legacy-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .phase-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:600px) {
+
+  section {
+    padding: 60px 16px;
+  }
+
+  .hero {
+    min-height: 630px;
+  }
+
+  .hero h1 {
+    letter-spacing: 2px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .warrior-grid,
+  .legacy-grid,
+  .phase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .warrior img {
+    height: 350px;
+  }
+
+  nav a {
+    margin: 6px;
+    font-size: 10px;
+  }
+
+  .story p {
+    font-size: 17px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+⚔ KINORA ⚔
+</div>
+
+<nav>
+
+<a href="#home">HOME</a>
+<a href="#story">STORY</a>
+<a href="#legacy">LEGACY</a>
+<a href="#warriors">WARRIORS</a>
+<a href="#game">GAME</a>
+<a href="#prophecy">PROPHECY</a>
+<a href="#community">COMMUNITY</a>
+
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="phase-label">
+PHASE III HAS BEGUN
+</div>
+
+<h1>KINORA</h1>
+
+<h2>THE ASCENSION</h2>
+
+<p>
+She awakened.
+
+The guardians gathered.
+
+Now five warriors stand before
+the ancient gates.
+
+The next chapter of the prophecy has begun.
+</p>
+
+<a class="button gold-button" href="#story">
+ENTER THE LEGEND
+</a>
+
+<a class="button" href="#warriors">
+MEET THE WARRIORS
+</a>
+
+<a class="button outline"
+href="https://kinora-fiveworld-quest.lovable.app"
+target="_blank"
+rel="noopener noreferrer">
+🎮 PLAY FIVEWORLD QUEST
+</a>
+
+</div>
+
+</section>
+
+
+<!-- THE STORY -->
+
+<section class="story-section" id="story">
+
+<div class="container">
+
+<h2 class="section-title">
+⚔ CHAPTER III: THE ASCENSION
+</h2>
+
+<p class="subtitle">
+The greatest chapter of Kinora's legend begins.
+</p>
+
+<div class="story">
+
+<h3>THE WARRIOR OF THE CRIMSON SKY</h3>
+
+<p>
+Long before the golden gates appeared,
+the forgotten lands were covered in darkness.
+
+The Eternal Core had fallen silent.
+
+The guardians were scattered across the realm.
+
+But one warrior continued walking beneath
+the crimson sky.
+
+Her name was Kinora.
+
+She sought no crown.
+
+She demanded no throne.
+
+Her purpose was to protect the light
+and those who still believed in it.
+</p>
+
+
+<h3>PHASE I: THE AWAKENING</h3>
+
+<p>
+During the Awakening,
+Kinora discovered the ancient flame.
+
+Hidden within the forgotten mountains,
+the Eternal Core had survived
+the darkness.
+
+When Kinora approached,
+the flame answered.
+
+Golden light returned to the sky.
+
+The ancient prophecy had begun.
+</p>
+
+
+<h3>PHASE II: THE GATHERING</h3>
+
+<p>
+The light reached distant kingdoms.
+
+Across mountains, forests,
+temples, and forgotten fortresses,
+guardians saw the golden symbol.
+
+They answered its call.
+
+Warriors emerged from the darkness.
+
+Each carried a different history.
+
+Each followed a different path.
+
+But all shared the same promise.
+
+Protect the light.
+
+Stand together.
+
+Never abandon a guardian.
+</p>
+
+
+<h3>PHASE III: THE ASCENSION</h3>
+
+<p>
+Now the mountain beneath
+the Eternal Core begins to tremble.
+
+Enormous golden gates appear
+above the crimson clouds.
+
+Ancient symbols burn upon their surface.
+
+From five distant paths,
+five warriors step forward.
+
+The Flame Guardian.
+
+The Rune Vanguard.
+
+The Emerald Shadow.
+
+The Oathkeeper.
+
+The Golden Vanguard.
+
+Together, they stand beside Kinora.
+</p>
+
+
+<div class="story-quote">
+
+"Only those who protect the light together
+may rise beyond the darkness."
+
+</div>
+
+
+<h3>THE GATES HAVE OPENED</h3>
+
+<p>
+Kinora raises her sword.
+
+The warriors prepare.
+
+Beyond the gates lie unknown worlds,
+forgotten mysteries,
+and challenges that will test
+the strength of every guardian.
+
+Kinora knows the truth.
+
+The Ascension is not about
+one warrior rising above the others.
+
+It is about discovering
+what they can become together.
+
+The Golden Age remains ahead.
+
+But the journey has already begun.
+</p>
+
+<h3 class="center">
+THE GUARDIANS WILL RISE.
+</h3>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- KINORA LEGACY -->
+
+<section class="legacy" id="legacy">
+
+<div class="container">
+
+<h2 class="section-title">
+WHO IS KINORA?
+</h2>
+
+<p class="subtitle">
+Kinora is a legendary woman warrior,
+a protector of the guardians,
+and a symbol of courage, loyalty, and unity.
+</p>
+
+<div class="legacy-grid">
+
+<div class="legacy-card">
+
+<h3>⚔ COURAGE</h3>
+
+<p>
+Kinora continues forward
+even when the path ahead
+is covered in darkness.
+</p>
+
+</div>
+
+
+<div class="legacy-card">
+
+<h3>🛡 LOYALTY</h3>
+
+<p>
+Every guardian matters.
+
+Kinora stands beside
+the warriors who answer her call.
+</p>
+
+</div>
+
+
+<div class="legacy-card">
+
+<h3>🔥 UNITY</h3>
+
+<p>
+One flame can illuminate the darkness.
+
+Together, the guardians
+can light an entire kingdom.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FIVE WARRIORS -->
+
+<section class="warriors" id="warriors">
+
+<div class="container">
+
+<h2 class="section-title">
+⚔ THE FIVE WARRIORS
+</h2>
+
+<p class="subtitle">
+Five guardians.
+Five unique powers.
+One shared prophecy.
+
+Together, they stand beside Kinora.
+</p>
+
+<div class="warrior-grid">
+
+
+<!-- WARRIOR 1 -->
+
+<div class="warrior">
+
+<img src="worrer01.jpg" alt="The Flame Guardian" loading="lazy">
+
+<div class="warrior-info">
+
+<div class="warrior-number">GUARDIAN 01</div>
+
+<h3>THE FLAME GUARDIAN</h3>
+
+<div class="warrior-role">
+KEEPER OF THE GOLDEN FIRE
+</div>
+
+<p>
+From the burning mountains
+comes a warrior surrounded
+by eternal golden flames.
+
+The Flame Guardian carries
+the ancient power of the first light.
+
+A defender of the Eternal Core
+and the warriors who protect it.
+</p>
+
+<div class="power">
+🔥 POWER: ETERNAL FLAME
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WARRIOR 2 -->
+
+<div class="warrior">
+
+<img src="worrer02.jpg" alt="The Rune Vanguard" loading="lazy">
+
+<div class="warrior-info">
+
+<div class="warrior-number">GUARDIAN 02</div>
+
+<h3>THE RUNE VANGUARD</h3>
+
+<div class="warrior-role">
+BEARER OF THE CELESTIAL BLADE
+</div>
+
+<p>
+Ancient runes shine
+across the armor
+of this mysterious guardian.
+
+The Rune Vanguard carries
+a blade filled with celestial energy.
+
+The secrets of the golden gates
+may be hidden within
+these ancient symbols.
+</p>
+
+<div class="power">
+💠 POWER: CELESTIAL RUNES
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WARRIOR 3 -->
+
+<div class="warrior">
+
+<img src="warror03.jpg" alt="The Emerald Shadow" loading="lazy">
+
+<div class="warrior-info">
+
+<div class="warrior-number">GUARDIAN 03</div>
+
+<h3>THE EMERALD SHADOW</h3>
+
+<div class="warrior-role">
+BLADE OF THE GREEN STORM
+</div>
+
+<p>
+From the forgotten forests
+comes a swift warrior
+surrounded by emerald energy.
+
+The Emerald Shadow
+moves through hidden paths
+and watches over the guardians.
+
+A mysterious protector
+of Kinora's growing legend.
+</p>
+
+<div class="power">
+🟢 POWER: EMERALD STORM
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WARRIOR 4 -->
+
+<div class="warrior">
+
+<img src="warror04.jpg" alt="The Oathkeeper" loading="lazy">
+
+<div class="warrior-info">
+
+<div class="warrior-number">GUARDIAN 04</div>
+
+<h3>THE OATHKEEPER</h3>
+
+<div class="warrior-role">
+SHIELD OF THE GATHERING
+</div>
+
+<p>
+The Oathkeeper carries
+a powerful shield
+bearing the name of Kinora.
+
+This guardian seeks no glory.
+
+The greatest purpose
+is to protect those
+standing nearby.
+
+When darkness approaches,
+the Oathkeeper holds the line.
+</p>
+
+<div class="power">
+🛡 POWER: UNBREAKABLE GUARD
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WARRIOR 5 -->
+
+<div class="warrior">
+
+<img src="warror06.jpg" alt="The Golden Vanguard" loading="lazy">
+
+<div class="warrior-info">
+
+<div class="warrior-number">GUARDIAN 05</div>
+
+<h3>THE GOLDEN VANGUARD</h3>
+
+<div class="warrior-role">
+GUARDIAN OF THE ASCENSION
+</div>
+
+<p>
+Beneath the golden banners
+stands a warrior carrying
+the spirit of unity.
+
+The Golden Vanguard
+guides the guardians
+toward the ancient gates.
+
+This warrior represents
+the promise that no guardian
+must face the journey alone.
+</p>
+
+<div class="power">
+👑 POWER: GOLDEN UNITY
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+<p class="center gold">
+⚔ FIVE WARRIORS. ONE LEGEND. ONE ASCENSION.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- VIDEO GAME -->
+
+<section class="game-section" id="game">
+
+<div class="container">
+
+<h2 class="section-title">
+🎮 KINORA: FIVEWORLD QUEST
+</h2>
+
+<p class="subtitle">
+The world of Kinora is more than a story.
+
+Now you can enter the adventure.
+</p>
+
+<div class="game-portal">
+
+<div class="game-symbol">
+⚔ ✦ ⚔
+</div>
+
+<h3>
+ENTER THE FIVEWORLD QUEST
+</h3>
+
+<p>
+Beyond the ancient gates
+lies a world waiting to be explored.
+
+Take your journey
+into the world of Kinora.
+
+The gates of Phase III are open.
+</p>
+
+<p class="gold">
+THE QUEST BEGINS HERE.
+</p>
+
+<a
+class="button gold-button"
+href="https://kinora-fiveworld-quest.lovable.app"
+target="_blank"
+rel="noopener noreferrer"
+>
+🎮 PLAY KINORA'S VIDEO GAME
+</a>
+
+<p style="font-size:14px;color:#bbb;">
+Click the button to open the game.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROPHECY -->
+
+<section class="prophecy" id="prophecy">
+
+<div class="container">
+
+<h2 class="section-title">
+📜 THE ANCIENT PROPHECY
+</h2>
+
+<p class="subtitle">
+Four chapters.
+One legendary journey.
+</p>
+
+<div class="phase-grid">
+
+
+<div class="phase">
+
+<div class="phase-status">
+PHASE I - COMPLETE
+</div>
+
+<h3>THE AWAKENING</h3>
+
+<p>
+The Eternal Core awakens.
+
+Kinora discovers
+the ancient flame.
+
+The first light returns.
+</p>
+
+</div>
+
+
+<div class="phase">
+
+<div class="phase-status">
+PHASE II - COMPLETE
+</div>
+
+<h3>THE GATHERING</h3>
+
+<p>
+The golden symbol
+appears in the sky.
+
+Guardians answer
+Kinora's call.
+
+The warriors unite.
+</p>
+
+</div>
+
+
+<div class="phase active">
+
+<div class="phase-status">
+PHASE III - ACTIVE
+</div>
+
+<h3>THE ASCENSION</h3>
+
+<p>
+The ancient gates open.
+
+Five warriors stand
+beside Kinora.
+
+The trials begin.
+</p>
+
+</div>
+
+
+<div class="phase">
+
+<div class="phase-status">
+PHASE IV - AHEAD
+</div>
+
+<h3>THE GOLDEN AGE</h3>
+
+<p>
+Beyond the trials lies
+the promise of a brighter future.
+
+The final chapter
+remains unwritten.
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GUARDIAN OATH -->
+
+<section class="oath">
+
+<div class="container">
+
+<h2 class="section-title">
+⚔ THE GUARDIAN OATH
+</h2>
+
+<div class="oath-box">
+
+<p>
+We stand where darkness gathers.
+
+We protect the flame
+when the world grows cold.
+
+We honor the warriors
+who stand beside us.
+
+We seek no throne.
+
+We abandon no guardian.
+
+Together,
+we carry the light forward.
+</p>
+
+<h3 class="gold">
+THE GUARDIANS WILL RISE.
+</h3>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- COMMUNITY -->
+
+<section class="community" id="community">
+
+<div class="container">
+
+<h2 class="section-title">
+🛡 JOIN THE GUARDIANS
+</h2>
+
+<p class="subtitle">
+Kinora's story continues through
+the guardians who stand together.
+
+Join the community.
+Follow the adventure.
+Become part of the legend.
+</p>
+
+<a
+class="button"
+href="https://t.me/kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+>
+JOIN TELEGRAM
+</a>
+
+<a
+class="button outline"
+href="https://x.com/Kinora1122"
+target="_blank"
+rel="noopener noreferrer"
+>
+FOLLOW ON X
+</a>
+
+<a
+class="button gold-button"
+href="https://kinora-fiveworld-quest.lovable.app"
+target="_blank"
+rel="noopener noreferrer"
+>
+🎮 PLAY THE GAME
+</a>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>⚔ KINORA ⚔</h2>
+
+<p>
+PHASE III: THE ASCENSION
+</p>
+
+<p>
+COURAGE • LOYALTY • UNITY
+</p>
+
+<p>
+THE GUARDIANS WILL RISE
+</p>
+
+<p style="font-size:12px;">
+© 2026 KINORA
+</p>
+
+<p style="font-size:12px;max-width:650px;margin:auto;">
+Kinora is a community-driven fictional fantasy
+and meme project. Warrior names, powers,
+and stories are fictional lore.
+No financial returns are promised.
+</p>
+
+</footer>
+
+</body>
+</html>
