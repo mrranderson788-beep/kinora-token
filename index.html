@@ -4,9 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>KINORA | Phase III: The Ascension</title>
+<title>KINORA | PHASE III: THE ASCENSION</title>
+
+<meta name="description" content="Enter the world of Kinora. Discover the five warriors, the Ascension prophecy, and play Kinora: Fiveworld Quest.">
 
 <style>
+
+:root {
+  --black: #070609;
+  --red: #e52b49;
+  --darkred: #370d1b;
+  --gold: #f5cb76;
+  --white: #fff7ef;
+  --gray: #c7b9c0;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -17,457 +29,58 @@ html {
 
 body {
   margin: 0;
-  background: #080608;
-  color: white;
+  background: var(--black);
+  color: var(--white);
   font-family: Georgia, serif;
-  text-align: center;
-}
-
-header {
-  background: #12080c;
-  border-bottom: 2px solid #a32437;
-  padding: 25px 10px;
-}
-
-header h1 {
-  color: #ffd177;
-  font-size: 45px;
-  letter-spacing: 5px;
-  margin: 10px;
-}
-
-nav {
-  margin-top: 20px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 8px;
-  font-size: 14px;
-  display: inline-block;
-}
-
-nav a:hover {
-  color: gold;
-}
-
-.hero {
-  padding: 100px 20px;
-  background: linear-gradient(
-    180deg,
-    #440c19,
-    #10070c,
-    #080608
-  );
-}
-
-.hero h2 {
-  font-size: clamp(35px, 7vw, 70px);
-  color: #ffd177;
-  text-shadow: 0 0 30px #dc3049;
-}
-
-.hero p {
-  font-size: 22px;
-  max-width: 750px;
-  margin: 25px auto;
 }
 
 section {
-  padding: 65px 20px;
+  padding: 85px 20px;
 }
 
-h2 {
-  color: #ffd177;
-  font-size: 36px;
-}
-
-h3 {
-  color: #ffd177;
-}
-
-.story {
-  max-width: 850px;
-  margin: auto;
-  text-align: left;
+p {
   line-height: 1.9;
-  font-size: 19px;
 }
 
-.story p {
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.center {
+  text-align: center;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.section-title {
+  font-size: clamp(35px, 5vw, 60px);
+  color: var(--gold);
+  text-align: center;
   margin-bottom: 25px;
 }
 
-.highlight {
-  color: #ff5870;
-  font-weight: bold;
-}
-
-.btn {
-  display: inline-block;
-  background: #c32743;
-  color: white;
-  padding: 16px 30px;
-  margin: 15px 8px;
-  text-decoration: none;
-  border-radius: 6px;
-  font-weight: bold;
-  border: 1px solid #ff657a;
-}
-
-.btn:hover {
-  background: #ef3857;
-}
-
-.warriors {
-  background: #120a10;
-}
-
-.warrior-grid {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(260px, 1fr)
-  );
-  gap: 25px;
-  max-width: 1150px;
-  margin: 40px auto;
-}
-
-.warrior-card {
-  background: #1b1017;
-  border: 2px solid #702b3b;
-  border-radius: 12px;
-  overflow: hidden;
-  transition: 0.3s;
-}
-
-.warrior-card:hover {
-  border-color: gold;
-  transform: translateY(-5px);
-}
-
-.warrior-card img {
-  width: 100%;
-  height: 380px;
-  object-fit: contain;
-  background: black;
-  display: block;
-}
-
-.warrior-card h3 {
-  padding: 0 15px;
-}
-
-.warrior-card p {
-  color: #ddd;
-  padding: 0 20px 25px;
-  line-height: 1.6;
-}
-
-.game-section {
-  background: linear-gradient(
-    180deg,
-    #12080c,
-    #4a1022,
-    #12080c
-  );
-  border-top: 1px solid #682337;
-  border-bottom: 1px solid #682337;
-}
-
-.game-box {
-  max-width: 750px;
-  margin: 35px auto;
-  background: #100b10;
-  border: 2px solid #ffd177;
-  border-radius: 15px;
-  padding: 45px 20px;
-  box-shadow: 0 0 40px #a3243744;
-}
-
-.game-box h3 {
-  font-size: 30px;
-}
-
-.game-box p {
+.subtitle {
+  text-align: center;
+  color: var(--gray);
+  max-width: 800px;
+  margin: 0 auto 45px;
   font-size: 19px;
-  line-height: 1.7;
 }
 
-.game-button {
-  background: linear-gradient(
-    45deg,
-    #b31e3f,
-    #e84a62
-  );
-  font-size: 20px;
-}
-
-.phase-grid {
-  display: grid;
-  grid-template-columns: repeat(
-    auto-fit,
-    minmax(210px, 1fr)
-  );
-  gap: 20px;
-  max-width: 1100px;
-  margin: 40px auto;
-}
-
-.phase {
-  background: #1b1117;
-  border: 1px solid #743040;
-  padding: 30px 20px;
-  border-radius: 10px;
-}
-
-.phase.active {
-  border: 2px solid gold;
-  background: #421323;
-}
-
-.phase span {
-  color: #ff657a;
-  font-weight: bold;
-}
-
-.community {
-  background: #160b10;
-}
-
-footer {
-  background: black;
-  color: #bbb;
-  padding: 35px 15px;
-  border-top: 1px solid #7d2839;
-}
-
-footer strong {
-  color: gold;
-}
-
-@media(max-width:600px) {
-  header h1 {
-    font-size: 32px;
-  }
-
-  .hero {
-    padding: 65px 15px;
-  }
-
-  section {
-    padding: 45px 15px;
-  }
-
-  h2 {
-    font-size: 28px;
-  }
-
-  .warrior-card img {
-    height: 350px;
-  }
-}
-</style>
-</head>
-
-<body>
-
-<header id="home">
-
-<h1>⚔️ KINORA ⚔️</h1>
-
-<p>THE GUARDIAN OF THE LIGHT</p>
-
-<nav>
-<a href="#home">HOME</a>
-<a href="#story">STORY</a>
-<a href="#warriors">WARRIORS</a>
-<a href="#game">GAME</a>
-<a href="#prophecy">PROPHECY</a>
-<a href="#community">COMMUNITY</a>
-</nav>
-
-</header>
-
-
-<!-- HOMEPAGE -->
-
-<div class="hero">
-
-<p style="color:gold">
-THE PROPHECY CONTINUES
-</p>
-
-<h2>PHASE III<br>THE ASCENSION</h2>
-
-<p>
-She awakened.
-
-The guardians gathered.
-
-Now Kinora and her warriors must rise together.
-</p>
-
-<a class="btn" href="#story">
-ENTER THE STORY
-</a>
-
-<a class="btn" href="#game">
-🎮 PLAY KINORA
-</a>
-
-</div>
-
-
-<!-- STORY -->
-
-<section id="story">
-
-<h2>⚔️ THE ASCENSION ⚔️</h2>
-
-<div class="story">
-
-<p>
-In the beginning, the world was silent.
-
-Darkness stretched across the forgotten lands.
-
-But one warrior refused to let the light disappear.
-</p>
-
-<p>
-Her name was <span class="highlight">KINORA.</span>
-</p>
-
-<p>
-During Phase I, The Awakening, Kinora discovered
-the ancient flame hidden within the realm.
-</p>
-
-<p>
-During Phase II, The Gathering, she called upon
-the guardians scattered across the land.
-</p>
-
-<p>
-They answered.
-</p>
-
-<p>
-Warriors emerged from distant kingdoms.
-
-Some carried the power of fire.
-
-Others commanded ancient runes,
-emerald energy, and unbreakable shields.
-</p>
-
-<p>
-Now the sky has changed.
-</p>
-
-<p>
-High above the mountains, enormous golden gates
-have appeared.
-</p>
-
-<p>
-A crimson storm moves across the horizon.
-</p>
-
-<p>
-The ancient prophecy has entered its third chapter.
-</p>
-
-<p class="highlight">
-PHASE III: THE ASCENSION.
-</p>
-
-<p>
-Kinora stands before the gates.
-
-Behind her stand the warriors
-who answered her call.
-</p>
-
-<p>
-A voice echoes from beyond the mountains:
-</p>
-
-<p style="color:gold">
-"Only those who protect the light together
-may enter the Golden Age."
-</p>
-
-<p>
-Kinora raises her sword.
-
-The warriors prepare.
-
-The gates begin to open.
-</p>
-
-<p>
-But what lies beyond them remains unknown.
-</p>
-
-<p class="highlight">
-THE ASCENSION HAS BEGUN.
-</p>
-
-</div>
-
-</section>
-
-
-<!-- WARRIORS -->
-
-<section class="warriors" id="warriors">
-
-<h2>⚔️ THE WARRIORS OF KINORA ⚔️</h2>
-
-<p>
-Five warriors have answered the call.
-Together, they defend the Core.
-</p>
-
-<div class="warrior-grid">
-
-
-<!-- WARRIOR 1 -->
-
-<div class="warrior-card">
-
-<img src="worrer01.jpg" alt="Golden Flame Warrior">
-
-<h3>🔥 THE FLAME GUARDIAN</h3>
-
-<p>
-Keeper of the Golden Fire.
-
-A powerful armored warrior surrounded
-by golden flames.
-
-Sworn to protect the eternal light.
-</p>
-
-</div>
-
-
-<!-- WARRIOR 2 -->
-
-<div class="warrior-card">
-
-<img src="worrer02.jpg" alt="Rune Warrior">
-
-<h3>💠 THE RUNE VANGUARD</h3>
-
-<p>
-Bearer of the Celestial Blade.
-
-Ancient runes illuminate the armor
-of this mysterious guardian.
-
-Protector
+.button {
+  display: inline-block;
+  background: linear-gradient(135deg, #a31938, #f04460);
+  padding: 16px 28px;
+  margin: 10px 5px;
+  color: white;
+  border: 1px solid #ff768b;
+  border-radius: 6px;
+  font: bold 13px Arial, sans-serif;
+  letter
